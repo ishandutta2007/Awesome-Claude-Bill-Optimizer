@@ -113,6 +113,8 @@ The sector is currently **moderately-to-highly fragmented**: while hyperscalers 
 
 18. **[Quicksilver](https://github.com/UditAkhourii/quicksilver)** [![GitHub_Stars](https://img.shields.io/github/stars/UditAkhourii/quicksilver?style=social&color=white)](https://github.com/UditAkhourii/quicksilver/stargazers)  
     Claude Code skill that delegates bulk judgment calls to lightweight local models, achieving up to 86% fewer Claude tokens on benchmarked multi-task evaluation suites.
+19. **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** [![GitHub_Stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=social&color=white)](https://github.com/aaqilmohamedkt/claude-limit-saver/stargazers)
+   Zero-dependency Rust CLI (`clsaver`) that compresses prompts and context locally — token estimation, log dedupe, JSON compaction, chat summarization, and budget tracking — so Claude usage limits last longer. MIT-licensed, fully local, no network or API key. Install: `cargo install claude-limit-saver`
 
 ---
 
